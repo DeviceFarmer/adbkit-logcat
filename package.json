@@ -21,6 +21,10 @@
     "type": "git",
     "url": "git+https://github.com/DeviceFarmer/adbkit-logcat.git"
   },
+  "funding": {
+    "type": "github",
+    "url": "https://github.com/sponsors/koral--"
+  },
   "scripts": {
     "compile": "tsc -p .",
     "format": "prettier --write . && eslint . --fix",
